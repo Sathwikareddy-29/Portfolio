@@ -1,0 +1,44 @@
+form{
+    margin:auto;
+    width: 600px;
+    background-color: bisque;
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px black;
+    align-items: center;
+}
+h2{
+    text-align: center;
+    color: rgb(224, 109, 182);
+
+}
+body{
+    font-family: Roboto;
+    background: rgb(152, 206, 210);
+
+}
+input,select,textarea{
+    width: 97%;
+    padding: 8px;
+    margin: 5px;
+}
+label{
+    font-weight: bold;
+}
+button{
+    padding: 10px;
+    margin: 10px;
+    background: rgb(243, 161, 244);
+    border-radius: 25px;
+    color: white;
+    width: 150px;
+    font-size: 20px;
+}
+button:hover{
+
+    background: rgb(197, 203, 240)
+}
+input[type=radio],
+        input[type=checkbox] {
+            width: auto;
+        } 

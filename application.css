@@ -1,0 +1,57 @@
+form{
+    margin:auto;
+    width: 600px;
+    background-color:white;
+    padding: 25px;
+    border-radius: 30px;
+    border-color: rgb(48, 47, 47)
+    
+}
+h2{
+    text-align: center;
+    color: rgba(44, 62, 159, 1);
+}
+fieldset{
+    border-radius: 15px;
+    border-color:  rgb(72, 95, 224);
+}
+body{
+    background: rgba(244, 246, 251, 1);
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+input,select,textarea{
+    width: 98%;
+    padding: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+legend{
+    font-weight: bold;
+    color:  rgb(78, 92, 172);
+}
+label{
+    font-weight: bold;
+}
+
+button{
+    
+    text-align: center;
+    background: #3f51b5;
+    color: white;
+    padding: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    border-radius: 6px;
+    margin: 10px;
+}
+button:hover {
+   
+    background: rgba(44, 62, 159, 1);
+    
+}
+input[type=radio],input[type=checkbox] {
+            width: auto;
+    } 
+
+
